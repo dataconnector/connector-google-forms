@@ -16,6 +16,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- Bootstrap Google Forms connector module with Maven metadata, licensing, and SPI registration (`feat: bootstrap google forms connector`)
+- Implement Google Forms connector with batch `read` and streaming `startStream` APIs, including OAuth2 and Service Account auth flows (`feat: implement google forms connector`)
+
+### Changed
+
+- Expand README with connector capabilities, configuration table, and usage examples (`docs: expand readme`)
+
 ---
 
 ## Version History
